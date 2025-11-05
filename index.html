@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skedai - Your Complex Schedule, Solved.</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>Skedai</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#download" class="nav-link cta-button">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">Smart Scheduling, <span class="gradient-text">Simplified</span></h2>
+                    <p class="hero-subtitle">Let AI optimize your calendar, automate meeting scheduling, and reclaim hours of your time every week.</p>
+                    <div class="hero-cta">
+                        <button class="primary-button">Try Sked</button>
+                        <a href="https://www.youtube.com/watch?v=RjT0CP8kOxA" target="_blank" class="secondary-button">Watch Demo</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Hours Saved Weekly</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Meeting Efficiency</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">Out of 2025 F6S AI Startups</span>
+                        </div>
+                    </div>
+                    <div class="hero-backing">
+                        <img src="data:image/png;base64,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" alt="F6S Logo" class="f6s-logo">
+                        <span class="backing-text">Backed by F6S: <strong>#12 out of 2m+ AI Startups 2025</strong></span>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card card-1">
+                        <div class="card-header">Next Meeting</div>
+                        <div class="card-content">Team Standup - 10:00 AM</div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-header">AI Optimization</div>
+                        <div class="card-content">3 meetings rescheduled for efficiency</div>
+                    </div>
+                    <div class="floating-card card-3">
+                        <div class="card-header">Time Saved</div>
+                        <div class="card-content">3.5 hours this week</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <div class="section-container">
+                <h2 class="section-title">Why Choose Skedai?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Smart Time Blocking</h3>
+                        <p>Our AI analyzes your work patterns to create optimal time blocks for deep work and meetings.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3>Team Coordination</h3>
+                        <p>Automatically find the best meeting times that work for everyone's schedule.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Multi-Calendar Sync</h3>
+                        <p>Seamlessly integrate with Google, Outlook, and Apple calendars in one unified view.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                            </svg>
+                        </div>
+                        <h3>Instant Scheduling</h3>
+                        <p>Share your scheduling link and let invitees book time instantly without back-and-forth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing-section">
+            <div class="section-container">
+                <h2 class="section-title">Simple, Transparent Pricing</h2>
+                <p class="section-subtitle">Choose the plan that fits your needs</p>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Free</h3>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">0</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>Up to 5 meetings per month</li>
+                            <li>Basic calendar sync</li>
+                            <li>Email notifications</li>
+                            <li>Mobile app access</li>
+                        </ul>
+                        <button class="pricing-button secondary">Get Started</button>
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3>Pro</h3>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">12</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>Unlimited meetings</li>
+                            <li>Advanced AI scheduling</li>
+                            <li>Multi-calendar sync</li>
+                            <li>Team scheduling</li>
+                            <li>Custom booking pages</li>
+                            <li>Priority support</li>
+                        </ul>
+                        <button class="pricing-button primary">Start Free Trial</button>
+                    </div>
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Enterprise</h3>
+                            <div class="price">
+                                <span class="currency">$</span>
+                                <span class="amount">49</span>
+                                <span class="period">/month</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li>Everything in Pro</li>
+                            <li>Advanced analytics</li>
+                            <li>API access</li>
+                            <li>SSO integration</li>
+                            <li>Dedicated account manager</li>
+                            <li>Custom integrations</li>
+                        </ul>
+                        <button class="pricing-button secondary">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <h2 class="section-title">About Skedai</h2>
+                <div class="about-content">
+                    <div class="mission-statement">
+                        <h3>Our Mission</h3>
+                        <p>At Skedai, we believe time is your most valuable asset. Our mission is to revolutionize how professionals manage their schedules by leveraging artificial intelligence to eliminate the friction of calendar management. We're building a future where scheduling happens seamlessly in the background, allowing you to focus on what truly matters - meaningful work and genuine connections.</p>
+                    </div>
+                    <div class="founders-section">
+                        <h3>Meet Our Founders</h3>
+                        <div class="founders-grid">
+                            <div class="founder-card">
+                                <div class="founder-avatar">
+                                    <div class="avatar-placeholder">AP</div>
+                                </div>
+                                <h4>Alex Proshkin</h4>
+                                <p class="founder-role">CEO & Co-Founder</p>
+                                <p class="founder-bio">Former Google product manager with 10+ years experience in AI and productivity tools. Passionate about creating technology that enhances human potential.</p>
+                            </div>
+                            <div class="founder-card">
+                                <div class="founder-avatar">
+                                    <div class="avatar-placeholder">MB</div>
+                                </div>
+                                <h4>Michael Bao</h4>
+                                <p class="founder-role">CTO & Co-Founder</p>
+                                <p class="founder-bio">Machine learning engineer from MIT with expertise in natural language processing and calendar optimization algorithms. Built scheduling systems for Fortune 500 companies.</p>
+                            </div>
+                            <div class="founder-card">
+                                <div class="founder-avatar">
+                                    <div class="avatar-placeholder">DK</div>
+                                </div>
+                                <h4>David Kim</h4>
+                                <p class="founder-role">CPO & Co-Founder</p>
+                                <p class="founder-bio">Product design leader from Apple and Meta with 15+ years crafting intuitive user experiences. Specializes in making complex AI systems accessible to everyday users.</p>
+                            </div>
+                            <div class="founder-card">
+                                <div class="founder-avatar">
+                                    <div class="avatar-placeholder">TD</div>
+                                </div>
+                                <h4>Trevor Duong</h4>
+                                <p class="founder-role">Head of Engineering</p>
+                                <p class="founder-bio">Full-stack architect from Amazon with deep expertise in distributed systems and real-time synchronization. Led teams building mission-critical scheduling infrastructure at scale.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="vision-section">
+                        <h3>Our Vision</h3>
+                        <p>We envision a world where AI assistants handle the mundane aspects of time management, freeing humans to engage in creative, strategic, and interpersonal activities that drive innovation and build relationships. Skedai is just the beginning of this transformation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="download" class="cta-section">
+            <div class="section-container">
+                <div class="cta-content">
+                    <h2>Ready to Transform Your Schedule?</h2>
+                    <p>Join thousands of professionals who've reclaimed their time with Skedai.</p>
+                    <div class="download-buttons">
+                        <a href="#" class="download-btn">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
+                        </a>
+                        <a href="#" class="download-btn">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Download on the App Store">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Skedai</h3>
+                    <p>Smart scheduling for modern professionals</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Skedai. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
